@@ -1,16 +1,131 @@
-# React + Vite
+# 🍽️ Restaurant CRM & Loyalty Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern **Restaurant CRM & Loyalty Management System** built using **React, Vite, JavaScript, Tailwind CSS, React Router, and localStorage**. This application helps restaurants manage customers, staff, billing, and loyalty rewards through dedicated dashboards for Admin, Staff, and Customers.
 
-Currently, two official plugins are available:
+> **Note:** This is a frontend-only project. All data is managed using browser localStorage.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 🏠 Landing Page
 
-## Expanding the ESLint configuration
+* Responsive Modern UI
+* Hero Section
+* Features Section
+* About Section
+* Contact Section
+* Loyalty Guide
+* Responsive Navigation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 👨‍💼 Admin Dashboard
+
+* System Overview
+* Staff Management
+* Customer Management
+* Loyalty Program
+* Adjust Loyalty Points
+* Reports & Analytics
+* Restaurant Settings
+
+### 👨‍🍳 Staff Dashboard
+
+* Register Customer
+* Search Customer
+* Generate Bill
+* Redeem Loyalty Points
+* Billing History
+* Staff Profile
+
+### 👤 Customer Dashboard
+
+* Login
+* View Loyalty Points
+* Billing History
+* Rewards
+* Profile Management
+
+---
+
+## 🎯 Loyalty Program
+
+### Reward Rules
+
+| Purchase Amount | Loyalty Points |
+| --------------: | -------------: |
+|      Below ₹100 |       0 Points |
+|            ₹100 |      10 Points |
+|            ₹150 |      15 Points |
+|            ₹250 |      25 Points |
+|            ₹500 |      50 Points |
+|           ₹1000 |     100 Points |
+
+### Membership Levels
+
+* 🥉 Bronze
+* 🥈 Silver
+* 🥇 Gold
+* 💎 Platinum
+
+---
+
+## 👥 User Roles
+
+### 👨‍💼 Admin
+
+* Manage Staff
+* Manage Customers
+* Configure Loyalty Program
+* Adjust Customer Points
+* View Reports & Analytics
+* Restaurant Settings
+
+### 👨‍🍳 Staff
+
+* Register Customers
+* Search Customers
+* Generate Bills
+* Redeem Loyalty Points
+* View Billing History
+
+### 👤 Customer
+
+* Login
+* View Loyalty Points
+* View Billing History
+* View Rewards
+* Manage Profile
+
+---
+
+## 🛠️ Tech Stack
+
+* React
+* Vite
+* JavaScript (ES6+)
+* Tailwind CSS
+* React Router DOM
+* Lucide React
+* localStorage
+
+---
+
+## 🔮 Future Improvements
+
+* Spring Boot Backend
+* MySQL Database
+* JWT Authentication
+* REST APIs
+* Role-Based Authorization
+* Email Notifications
+* Payment Gateway Integration
+* Cloud Deployment
+* Real-Time Analytics
+
+---
+
+## 👨‍💻 Author
+
+**Alok Choudhary**
+
+If you found this project useful, consider giving it a ⭐ on GitHub.
